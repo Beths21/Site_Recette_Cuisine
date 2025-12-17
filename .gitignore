@@ -1,0 +1,4 @@
+/vendor/
+/app/Storage/users.json
+/.idea/
+/.vscode/

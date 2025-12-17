@@ -1,0 +1,12 @@
+{
+  "name": "site/recette-cuisine",
+  "description": "Simple PHP recipes app",
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "php": ">=7.1"
+  }
+}

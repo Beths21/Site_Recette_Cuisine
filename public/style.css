@@ -1,0 +1,163 @@
+body header{ background-color: hsl(26, 95%, 51%);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    
+    
+       
+}
+.texte_entete{
+     font-style: oblique;
+     color:firebrick ;
+     font-size: 10px;
+}
+.logo{ 
+    display: flex;
+    align-items: center;
+    width: 30px;
+    height: auto;
+}
+
+.liste_type_menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 10px;
+}
+
+.mini_menu{
+    padding: 8px 25px;
+    border-radius: 999px;
+    background-color: hsl(26, 95%, 51%);
+    font-weight: bold;
+    /* border: 2px solid; */
+}
+
+.container_bloc{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 1000px;
+    gap: 20px;
+    margin: 20px auto;
+
+}
+
+.bloc_recette{
+    /* height: 200px; */
+    border-radius: 20px;
+    border: 1px solid;
+    padding: 15px;
+}
+
+.bloc_recette h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.bloc_recette img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    object-fit: cover;
+}
+
+.bloc_recette .description {
+    margin-bottom: 10px;
+}
+
+.bloc_recette .preparation h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    text-decoration: underline;
+}
+
+.bloc_recette .preparation ol {
+    padding-left: 20px;
+}
+
+
+.page_detail {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+    background-color: #f5f5f5; /* <-- si tu ne vois pas ce gris, c'est que ce CSS n'est pas lu */
+}
+
+.bloc_recette_detail {
+    background-color: #ffffff;
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.entete_recette {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.entete_recette img {
+    width: 260px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.texte_recette h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.description_recette {
+    margin: 0;
+    color: #555;
+}
+
+.section_recette {
+    margin-top: 20px;
+}
+
+.section_recette h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.liste_ingredients {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.liste_ingredients li {
+    margin-bottom: 4px;
+}
+
+.texte_preparation {
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.bouton_retour {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #333;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.bouton_retour:hover {
+    background-color: #333;
+    color: #fff;
+}
